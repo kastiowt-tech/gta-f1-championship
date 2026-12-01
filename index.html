@@ -531,7 +531,7 @@ body { background: #080d12 !important; color: #f2f7f8 !important; }
         <div class="new-season-banner">
             <div class="left">
                 <i class="fas fa-crown"></i>
-                <span>СЕЗОН 5 ЗАВЕРШЁН! SOVYCH05 — ЧЕМПИОН! MERCEDES-AMG — КУБОК КОНСТРУКТОРОВ!</span>
+                <span>СЕЗОН 5 ОКОНЧЕН! SOVYCH05 — ЧЕМПИОН! MERCEDES-AMG — КУБОК КОНСТРУКТОРОВ!</span>
             </div>
             <div class="right">◆ ФИНАЛ: GREENLIGHT GP</div>
         </div>
@@ -844,102 +844,14 @@ body { background: #080d12 !important; color: #f2f7f8 !important; }
  {name:'Fan_JoJo',team:'Mercedes-AMG',teamKey:'mercedes',rank:5,wins:1,podiums:5,poles:1,points:98},
  {name:'Wallableb',team:'Cadillac + Alpine',teamKey:'cadillac',rank:6,wins:0,podiums:3,poles:0,points:93},
  {name:'vitall_duo',team:'Scuderia Ferrari',teamKey:'ferrari',rank:7,wins:0,podiums:2,poles:0,points:89},
- {name:'Liquer',team:'Scuderia Ferrari',teamKey:'ferrari',rank:8,wins:1,podiums:6,poles:3,points:74}
-];
-
-        /* ---------- ДОСТИЖЕНИЯ ---------- */
-        const achievementsData = [
- {icon:'crown',title:'Чемпион сезона 5',holder:'SOVYCH05',value:'243 очка',note:'Первый титул в карьере; отрыв от P2 — 62 очка.'},
- {icon:'trophy',title:'Кубок конструкторов S5',holder:'Mercedes-AMG F1 Team',value:'456 очков',note:'Преимущество над Ferrari — 256 очков.'},
- {icon:'flag-checkered',title:'Победитель Greenlight GP',holder:'kastillio',value:'25 очков',note:'Победа с поул-позиции (P1=P1).'},
- {icon:'bolt',title:'Вице-чемпион S5',holder:'Vin_Diselll',value:'181 очко',note:'Отставание от чемпиона — 62 очка.'},
- {icon:'medal',title:'Бронзовый призёр S5',holder:'kastillio',value:'167 очков',note:'Aston Martin + Mercedes-AMG.'},
- {icon:'users',title:'Двойной подиум Mercedes',holder:'SOVYCH05 и Fan_JoJo',value:'P1 + P3',note:'Burger Shot GP.'},
- {icon:'star',title:'Дебютный сезон Fan_JoJo',holder:'Fan_JoJo',value:'P5 • 98 очков',note:'Победа на Austrian GP в дебютном сезоне.'},
- {icon:'shield-alt',title:'Наибольшее количество штрафов',holder:'Vin_Diselll',value:'Лидер пелотона',note:'Точное число штрафов не указано.'},
- {icon:'times-circle',title:'Наибольшее количество DNF',holder:'Vin_Diselll',value:'9 сходов',note:'По предоставленной карьерной статистике.'},
- {icon:'ban',title:'Наибольшее количество DSQ',holder:'vitall_duo',value:'8 DSQ',note:'По предоставленной карьерной статистике.'}
-];
-
-        /* ---------- ДАННЫЕ ГОНОК ---------- */
-        const racesData = {
-            'oracle-gp': { title: 'Oracle GP', date: '10.04.2026', results: [
-                { position: 1, name: 'SOVYCH05', team: 'Mercedes-AMG', points: 25, status: 'finished', teamKey: 'mercedes', num: '88', qualy: 'P1=P1' },
-                { position: 2, name: 'Fan_JoJo', team: 'Mercedes-AMG', points: 18, status: 'finished', teamKey: 'mercedes', num: '35', qualy: 'P2=P2' },
-                { position: 3, name: 'Vin_Diselll', team: 'Red Bull Racing', points: 15, status: 'finished', teamKey: 'redbull', num: '33', qualy: 'P3=P3' },
-                { position: 4, name: 'tom_kruiser', team: 'Alpine', points: 12, status: 'finished', teamKey: 'alpine', num: '12', qualy: 'P9>P4' },
-                { position: 5, name: 'vitall_duo', team: 'Haas', points: 10, status: 'finished', teamKey: 'haas', num: '27', qualy: 'P7>P5' },
-                { position: 6, name: 'Liquer', team: 'Scuderia Ferrari', points: 8, status: 'finished', teamKey: 'ferrari', num: '77', qualy: 'P6=P6' },
-                { position: 7, name: 'VLADIVOSTOK', team: 'Williams', points: 6, status: 'finished', teamKey: 'williams', num: '23', qualy: 'P5>P7' },
-                { position: 8, name: 'Wallableb', team: 'Cadillac', points: 4, status: 'finished', teamKey: 'cadillac', num: '3', qualy: 'P8=P8' },
-                { position: 'DSQ', name: 'jetleoden', team: 'Haas', points: 0, status: 'dsq', reason: 'Полностью дисквалифицирован', teamKey: 'haas', num: '6', qualy: 'P3>DSQ' }
-            ]},
-            'italian-sprint': { title: 'Italian GP Sprint', date: '17.04.2026', results: [
-                { position: 1, name: 'SOVYCH05', team: 'Mercedes-AMG', points: 8, status: 'finished', teamKey: 'mercedes', num: '88', qualy: 'P3>P1' },
-                { position: 2, name: 'kastillio', team: 'Mercedes-AMG', points: 7, status: 'finished', teamKey: 'mercedes', num: '1', qualy: 'P1>P2' },
-                { position: 3, name: 'Vin_Diselll', team: 'Red Bull Racing', points: 6, status: 'finished', teamKey: 'redbull', num: '33', qualy: 'P4>P3' },
-                { position: 4, name: 'tom_kruiser', team: 'Alpine', points: 5, status: 'finished', teamKey: 'alpine', num: '12', qualy: 'P2>P4' },
-                { position: 5, name: 'Wallableb', team: 'Cadillac', points: 4, status: 'finished', teamKey: 'cadillac', num: '3', qualy: 'P8>P5' },
-                { position: 6, name: 'Liquer', team: 'Scuderia Ferrari', points: 3, status: 'finished', teamKey: 'ferrari', num: '77', qualy: 'P5>P6' },
-                { position: 7, name: 'yoki4', team: 'McLaren', points: 2, status: 'finished', teamKey: 'mclaren', num: '7', qualy: 'P7=P7' },
-                { position: 8, name: 'vitall_duo', team: 'Scuderia Ferrari', points: 1, status: 'finished', teamKey: 'ferrari', num: '27', qualy: 'P6>P8' }
-            ]},
-            'italian-gp': { title: 'ITALIAN GP', date: '24.04.2026', results: [
-                { position: 1, name: 'SOVYCH05', team: 'Mercedes-AMG', points: 25, status: 'finished', teamKey: 'mercedes', num: '88', qualy: 'P3>P1' },
-                { position: 2, name: 'kastillio', team: 'Mercedes-AMG', points: 18, status: 'finished', teamKey: 'mercedes', num: '1', qualy: 'P2=P2' },
-                { position: 3, name: 'tom_kruiser', team: 'Alpine', points: 15, status: 'finished', teamKey: 'alpine', num: '12', qualy: 'P1>P3' },
-                { position: 4, name: 'yoki4', team: 'McLaren', points: 12, status: 'finished', teamKey: 'mclaren', num: '7', qualy: 'P6>P4' },
-                { position: 5, name: 'Vin_Diselll', team: 'Red Bull Racing', points: 10, status: 'finished', teamKey: 'redbull', num: '33', qualy: 'P4>P5' },
-                { position: 6, name: 'Liquer', team: 'Scuderia Ferrari', points: 8, status: 'finished', teamKey: 'ferrari', num: '77', qualy: 'P7>P6' },
-                { position: 7, name: 'vitall_duo', team: 'Scuderia Ferrari', points: 6, status: 'finished', teamKey: 'ferrari', num: '27', qualy: 'P5>P7' },
-                { position: 'DSQ', name: 'Wallableb', team: 'Cadillac', points: 0, status: 'dsq', reason: 'Игнорирование синих флагов', teamKey: 'cadillac', num: '3', qualy: 'P8>DSQ' }
-            ]},
-            'austrian-gp': { title: 'AUSTRIAN GP', date: '01.05.2026', results: [
-                { position: 1, name: 'Fan_JoJo', team: 'Mercedes-AMG', points: 25, status: 'finished', teamKey: 'mercedes', num: '35', qualy: 'P1=P1' },
-                { position: 2, name: 'vitall_duo', team: 'Scuderia Ferrari', points: 18, status: 'finished', teamKey: 'ferrari', num: '27', qualy: 'P7>P2' },
-                { position: 3, name: 'Liquer', team: 'Scuderia Ferrari', points: 15, status: 'finished', teamKey: 'ferrari', num: '77', qualy: 'P5>P3' },
-                { position: 'DSQ', name: 'Vin_Diselll', team: 'Red Bull Racing', points: 0, status: 'dsq', reason: 'Столкновение с Liquer', teamKey: 'redbull', num: '33', qualy: 'P2>DSQ' },
-                { position: 'DNF', name: 'SOVYCH05', team: 'Mercedes-AMG', points: 0, status: 'dnf', reason: 'Авария', teamKey: 'mercedes', num: '88', qualy: 'P3>DNF' }
-            ]},
-            'burger-shot-gp': { title: 'Burger Shot GP', date: '08.05.2026', results: [
-                { position: 1, name: 'SOVYCH05', team: 'Mercedes-AMG', points: 25, status: 'finished', teamKey: 'mercedes', num: '88', qualy: 'P2>P1' },
-                { position: 2, name: 'Vin_Diselll', team: 'Red Bull Racing', points: 18, status: 'finished', teamKey: 'redbull', num: '33', qualy: 'P1>P2' },
-                { position: 3, name: 'Fan_JoJo', team: 'Mercedes-AMG', points: 15, status: 'finished', teamKey: 'mercedes', num: '35', qualy: 'P3=P3' },
-                { position: 4, name: 'tom_kruiser', team: 'Alpine', points: 12, status: 'finished', teamKey: 'alpine', num: '12', qualy: 'P4=P4' },
-                { position: 5, name: 'kastillio', team: 'Aston Martin', points: 10, status: 'finished', teamKey: 'aston', num: '1', qualy: 'P5=P5' },
-                { position: 6, name: 'vitall_duo', team: 'Scuderia Ferrari', points: 8, status: 'finished', teamKey: 'ferrari', num: '27', qualy: 'P7>P6' },
-                { position: 7, name: 'Liquer', team: 'Scuderia Ferrari', points: 6, status: 'finished', teamKey: 'ferrari', num: '77', qualy: 'P8>P7' },
-                { position: 8, name: 'yoki4', team: 'McLaren', points: 4, status: 'finished', teamKey: 'mclaren', num: '7', qualy: 'P6>P8' }
-            ]},
-            'greenlight-gp': { title: 'GREENLIGHT GP', date: '15.05.2026', results: [
-                { position: 1, name: 'kastillio', team: 'Mercedes-AMG', points: 25, status: 'finished', teamKey: 'mercedes', num: '1', qualy: 'P1=P1' },
-                { position: 2, name: 'SOVYCH05', team: 'Mercedes-AMG', points: 18, status: 'finished', teamKey: 'mercedes', num: '88', qualy: 'P7>P2' },
-                { position: 3, name: 'Vin_Diselll', team: 'Red Bull Racing', points: 15, status: 'finished', teamKey: 'redbull', num: '33', qualy: 'P6>P3' },
-                { position: 4, name: 'epilepticseizur', team: 'Aston Martin', points: 12, status: 'finished', teamKey: 'aston', num: '66', qualy: 'P5>P4' },
-                { position: 5, name: 'Wallableb', team: 'Alpine Ferrari', points: 10, status: 'finished', teamKey: 'alpine', num: '3', qualy: 'P2>P5' },
-                { position: 6, name: 'vitall_duo', team: 'Scuderia Ferrari', points: 8, status: 'finished', teamKey: 'ferrari', num: '27', qualy: 'P3>P6' },
-                { position: 7, name: 'yoki4', team: 'McLaren', points: 6, status: 'finished', teamKey: 'mclaren', num: '7', qualy: 'P4>P7' },
-                { position: 8, name: 'Liquer', team: 'Scuderia Ferrari', points: 4, status: 'finished', teamKey: 'ferrari', num: '77', qualy: 'P8=P8' }
-            ]}
-        };
-
-        /* ---------- ЛИЧНЫЙ ЗАЧЁТ ---------- */
-        const driverStandingsData = [
-            { rank: 1, name: 'SOVYCH05', num: '88', team: 'Mercedes-AMG F1 Team', points: 243, tag: 'ЧЕМПИОН', tagClass: 'white', teamKey: 'mercedes' },
-            { rank: 2, name: 'Vin_Diselll', num: '33', team: 'Red Bull Racing F1 Team', points: 181, tag: 'ВИЦЕ-ЧЕМПИОН', tagClass: '', teamKey: 'redbull' },
-            { rank: 3, name: 'kastillio', num: '1', team: 'Aston Martin F1 Team + Mercedes-AMG F1 Team', points: 167, tag: 'БРОНЗОВЫЙ ПРИЗЁР', tagClass: '', teamKey: 'aston' },
-            { rank: 4, name: 'tom_kruiser', num: '12', team: 'Alpine F1 Team', points: 116, tag: '', tagClass: '', teamKey: 'alpine' },
-            { rank: 5, name: 'Fan_JoJo', num: '35', team: 'Mercedes-AMG F1 Team', points: 98, tag: '', tagClass: '', teamKey: 'mercedes' },
-            { rank: 6, name: 'Wallableb', num: '3', team: 'Cadillac F1 Team + Alpine F1 Team', points: 93, tag: '', tagClass: '', teamKey: 'cadillac' },
-            { rank: 7, name: 'vitall_duo', num: '27', team: 'Scuderia Ferrari F1 Team', points: 89, tag: '', tagClass: '', teamKey: 'ferrari' },
-            { rank: 8, name: 'Liquer', num: '77', team: 'Scuderia Ferrari F1 Team', points: 74, tag: '', tagClass: '', teamKey: 'ferrari' },
-            { rank: 9, name: 'overshadower', num: '15', team: 'Scuderia Ferrari F1 Team', points: 65, tag: '', tagClass: '', teamKey: 'ferrari' },
-            { rank: 10, name: 'yoki4', num: '7', team: 'McLaren F1 Team', points: 50, tag: '', tagClass: '', teamKey: 'mclaren' },
-            { rank: 11, name: 'Aktrissa', num: '44', team: 'Red Bull Racing F1 Team', points: 14, tag: '', tagClass: '', teamKey: 'redbull' },
-            { rank: 12, name: 'VLADIVOSTOK', num: '23', team: 'Williams F1 Team', points: 14, tag: '', tagClass: '', teamKey: 'williams' },
-            { rank: 13, name: 'epilepticseizur', num: '66', team: 'Aston Martin F1 Team', points: 12, tag: '', tagClass: '', teamKey: 'aston' },
-            { rank: 14, name: 'jetleoden', num: '6', team: 'Haas F1 Team', points: 0, tag: 'DSQ', tagClass: '', teamKey: 'haas' }
-        ];
+ {name:'Liquer',team:'Scuderia Ferrari',teamKey:'ferrari',rank:8,wins:1,podiums:6,poles:3,points:74},
+ {name:'overshadower',team:'Scuderia Ferrari',teamKey:'ferrari',rank:9,wins:0,podiums:2,poles:0,points:65},
+ {name:'yoki4',team:'McLaren',teamKey:'mclaren',rank:10,wins:0,podiums:1,poles:0,points:50},
+ {name:'Aktrissa',team:'Red Bull Racing',teamKey:'redbull',rank:11,wins:0,podiums:0,poles:0,points:14},
+ {name:'VLADIVOSTOK',team:'Williams',teamKey:'williams',rank:12,wins:0,podiums:0,poles:0,points:14},
+ {name:'epilepticseizur',team:'Aston Martin',teamKey:'aston',rank:13,wins:0,podiums:0,poles:0,points:12},
+ {name:'jetleoden',team:'Haas',teamKey:'haas',rank:14,wins:0,podiums:0,poles:0,points:0}
+ ];
 
         /* ---------- КУБОК КОНСТРУКТОРОВ ---------- */
         const teamStandingsData = [
@@ -961,19 +873,19 @@ body { background: #080d12 !important; color: #f2f7f8 !important; }
             { race: 'Italian GP', name: 'SOVYCH05', team: 'Mercedes-AMG' },
             { race: 'Austrian GP', name: 'Fan_JoJo', team: 'Mercedes-AMG' },
             { race: 'Burger Shot GP', name: 'SOVYCH05', team: 'Mercedes-AMG' },
-            { race: 'Greenlight GP', name: 'kastillio', team: 'Mercedes-AMG' }
+            { race: 'Greenlight GP', name: 'kastillio', team: 'Mercedes-AMG F1 Team' }
         ];
 
         /* ---------- РЕЙТИНГ ---------- */
         const ratingData = [
             { rank: 1, name: 'SOVYCH05', team: 'Mercedes-AMG', teamKey: 'mercedes', score: 93, tier: 'elite', tierLabel: 'ELITE', wins: 14, podiums: 25, poles: 0, points: 243, analysis: 'Доминирующий чемпион S5. 14 побед, 25 подиумов. Первый титул, но уже легендарный сезон.' },
-            { rank: 2, name: 'kastillio', team: 'Aston Martin + Mercedes-AMG', teamKey: 'aston', score: 97, tier: 'goat', tierLabel: 'GOAT', wins: 34, podiums: 54, poles: 31, points: 167, analysis: 'Четырёхкратный чемпион. 34 победы, 31 поул. Победа в финальном Greenlight GP подтверждает класс.' },
-            { rank: 3, name: 'Vin_Diselll', team: 'Red Bull Racing', teamKey: 'redbull', score: 86, tier: 'excellent', tierLabel: 'EXCELLENT', wins: 4, podiums: 21, poles: 4, points: 181, analysis: 'Вице-чемпион S5. Стабильно быстр, но не хватило темпа для борьбы за титул.' },
-            { rank: 4, name: 'Liquer', team: 'Scuderia Ferrari', teamKey: 'ferrari', score: 73, tier: 'good', tierLabel: 'GOOD', wins: 1, podiums: 6, poles: 3, points: 74, analysis: 'Победа на China GP с P10 — историческое достижение. 3 поула.' },
+            { rank: 2, name: 'Vin_Diselll', team: 'Red Bull Racing', teamKey: 'redbull', score: 86, tier: 'excellent', tierLabel: 'EXCELLENT', wins: 4, podiums: 21, poles: 4, points: 181, analysis: 'Вице-чемпион S5. Стабильно быстр, но не хватило темпа для борьбы за титул.' },
+            { rank: 3, name: 'kastillio', team: 'Aston Martin + Mercedes-AMG', teamKey: 'aston', score: 97, tier: 'goat', tierLabel: 'GOAT', wins: 34, podiums: 54, poles: 31, points: 167, analysis: 'Четырёхкратный чемпион. 34 победы, 31 поул. Победа в финальном Greenlight GP подтверждает класс.' },
+            { rank: 4, name: 'tom_kruiser', team: 'Alpine', teamKey: 'alpine', score: 67, tier: 'average', tierLabel: 'AVERAGE', wins: 0, podiums: 5, poles: 1, points: 116, analysis: 'Стабильный пилот Alpine. 5 подиумов, но без побед.' },
             { rank: 5, name: 'Fan_JoJo', team: 'Mercedes-AMG', teamKey: 'mercedes', score: 71, tier: 'good', tierLabel: 'GOOD', wins: 1, podiums: 5, poles: 1, points: 98, analysis: 'Победа на Austrian GP в дебютном сезоне. Сильный старт карьеры.' },
-            { rank: 6, name: 'tom_kruiser', team: 'Alpine', teamKey: 'alpine', score: 67, tier: 'average', tierLabel: 'AVERAGE', wins: 0, podiums: 5, poles: 1, points: 116, analysis: 'Стабильный пилот Alpine. 5 подиумов, но без побед.' },
-            { rank: 7, name: 'Wallableb', team: 'Cadillac + Alpine', teamKey: 'cadillac', score: 61, tier: 'average', tierLabel: 'AVERAGE', wins: 0, podiums: 3, poles: 0, points: 93, analysis: 'Дебютант S5. 3 подиума — хороший результат для первого сезона.' },
-            { rank: 8, name: 'vitall_duo', team: 'Scuderia Ferrari', teamKey: 'ferrari', score: 59, tier: 'average', tierLabel: 'AVERAGE', wins: 0, podiums: 2, poles: 0, points: 89, analysis: 'Второй пилот Ferrari. 8 DSQ за карьеру — проблемы с дисциплиной.' },
+            { rank: 6, name: 'Wallableb', team: 'Cadillac + Alpine', teamKey: 'cadillac', score: 61, tier: 'average', tierLabel: 'AVERAGE', wins: 0, podiums: 3, poles: 0, points: 93, analysis: 'Дебютант S5. 3 подиума — хороший результат для первого сезона.' },
+            { rank: 7, name: 'vitall_duo', team: 'Scuderia Ferrari', teamKey: 'ferrari', score: 59, tier: 'average', tierLabel: 'AVERAGE', wins: 0, podiums: 2, poles: 0, points: 89, analysis: 'Второй пилот Ferrari. 8 DSQ за карьеру — проблемы с дисциплиной.' },
+            { rank: 8, name: 'Liquer', team: 'Scuderia Ferrari', teamKey: 'ferrari', score: 73, tier: 'good', tierLabel: 'GOOD', wins: 1, podiums: 6, poles: 3, points: 74, analysis: 'Победа на China GP с P10 — историческое достижение. 3 поула.' },
             { rank: 9, name: 'overshadower', team: 'Scuderia Ferrari', teamKey: 'ferrari', score: 56, tier: 'average', tierLabel: 'AVERAGE', wins: 0, podiums: 2, poles: 0, points: 65, analysis: 'Дебютант S5. 2 подиума, но нестабильность.' },
             { rank: 10, name: 'yoki4', team: 'McLaren', teamKey: 'mclaren', score: 51, tier: 'weak', tierLabel: 'WEAK', wins: 0, podiums: 1, poles: 0, points: 50, analysis: 'Дебютант S5. 1 подиум, но в целом слабый сезон.' },
             { rank: 11, name: 'Aktrissa', team: 'Red Bull Racing', teamKey: 'redbull', score: 43, tier: 'weak', tierLabel: 'WEAK', wins: 0, podiums: 0, poles: 0, points: 14, analysis: 'Мало гонок в S5. Недостаточно данных.' },
